@@ -1,0 +1,21 @@
+# Model weights
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+*.pkl
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+*.egg-info/
+
+# Data
+*.csv
+*.json
+data/
+datasets/
